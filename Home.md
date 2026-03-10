@@ -23,4 +23,4 @@ Gelişmiş teknoloji ve benzersiz aroma deneyimlerini bir araya getiren , Tobacc
 * **Uygun Fiyatlar:** Her bütçeye hitap eden rekabetçi fiyat politikamızla kaliteye ulaşmak artık çok kolay.
 * **Hızlı Teslimat:** Siparişleriniz en kısa sürede özenle paketlenerek adresinize ulaştırılır.
 
-Siz de Tobacco Turkey ailesine katılın, elektronik sigara ve IQOS dünyasındaki en yeni ürünleri keşfetmenin keyfini çıkarın. Kalite, çeşitlilik ve müşteri memnuniyeti için doğru adrestesiniz! Bu çeşit içerik üreten [Devianart Deniz Çakıcı sayfası belki ilginizi çekebilir ](https://www.deviantart.com/denizcakici)
+Siz de Tobacco Turkey ailesine katılın, elektronik sigara ve IQOS dünyasındaki en yeni ürünleri keşfetmenin keyfini çıkarın. Kalite, çeşitlilik ve müşteri memnuniyeti için doğru adrestesiniz! Bu çeşit içerik üreten [Devianart Deniz Çakıcı](https://www.deviantart.com/denizcakici) sayfası belki ilginizi çekebilir 
